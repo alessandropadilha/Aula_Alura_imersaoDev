@@ -1,0 +1,80 @@
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0; /* Remove a margem padrão para evitar espaços indesejados */
+    background-color: darkcyan;
+    font-family: sans-serif; /* Adiciona uma fonte padrão para melhor legibilidade */
+}
+
+/*
+ * Container principal do cabeçalho.
+ * Usamos display: flex para alinhar os itens (navegação e busca).
+ * Adicionamos um padding e margin-top para empurrar o conteúdo para baixo.
+ */
+.main-header {
+    display: flex;
+    justify-content: space-between; /* Coloca a navegação de um lado e a busca do outro */
+    align-items: center; /* Alinha os itens verticalmente ao centro */
+    padding: 20px;
+    margin-top: 30px; /* Empurra o cabeçalho para baixo */
+    background-color: #f8f9fa; /* Adiciona uma cor de fundo para o cabeçalho */
+    border-radius: 8px;
+}
+
+/* Remove os marcadores da lista de navegação */
+.main-nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+/*
+ * Container da busca.
+ * Usamos display: flex para que o campo de input e o botão fiquem na mesma linha.
+ */
+.search-container {
+    display: flex;
+}
+
+/*
+ * Aumenta a largura do campo de input dentro do container de busca
+ * para que o placeholder "Digite uma linguagem de programação" seja totalmente visível.
+ */
+.search-container input[type="text"] {
+    width: 250px; /* Ajuste este valor conforme a necessidade para o texto caber */
+}
+
+/*
+ * Estiliza o botão de busca com um fundo cinza claro.
+ */
+.search-container button {
+    background-color: #f0f0f0; /* Define um fundo cinza claro */
+    border: 1px solid #ccc;    /* Adiciona uma borda sutil para melhor visualização */
+    cursor: pointer;           /* Muda o cursor para uma mão para indicar que é clicável */
+}
+
+main {
+    flex-grow: 1; /* Faz o conteúdo principal crescer para ocupar o espaço disponível */
+}
+
+footer {
+    background-color: #333; /* Cor de fundo para o rodapé */
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer ul {
+    padding: 0;
+}
+
+footer ul li {
+    display: inline; /* Coloca os itens da lista na mesma linha */
+    margin: 0 15px; /* Adiciona espaçamento entre os itens */
+}
+
+footer a {
+    color: white; /* Muda a cor dos links para branco */
+    text-decoration: none; /* Remove o sublinhado dos links */
+}
